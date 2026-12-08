@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7ce68">
+  <meta name="description" content="Meet CoffeeConnects: a welcoming café and community space for coffee, work, ideas and connection. Coffee tastes better together.">
+  <meta property="og:title" content="About CoffeeConnects — Our Story">
+  <meta property="og:description" content="A café is a little more special when it brings people together. Coffee tastes better together.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coffeeconnects.vercel.app/about.html">
+  <title>About CoffeeConnects — Our Story</title>
+  <link rel="canonical" href="https://coffeeconnects.vercel.app/about.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS compiled stylesheet with cache-buster -->
+  <link rel="stylesheet" href="./assets/styles.css?v=5.0">
+  
+  <style>
+    :root {
+      --color-honey: #f7ce68;
+      --color-espresso: #30251e;
+      --color-rust: #9a381e;
+      --color-milk: #fff7e7;
+      --color-cream: #fbf8f1;
+      --color-sand: #f2eadc;
+      --color-paper: #fffdf8;
+      --color-border-warm: #e8dfd2;
+      --color-muted-coffee: #75685f;
+    }
+    
+    body {
+      background-color: var(--color-cream);
+      color: var(--color-espresso);
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow-x: hidden;
+      min-width: 320px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    .font-display {
+      font-family: 'Bricolage Grotesque', 'Bricolage', sans-serif;
+      letter-spacing: -0.035em;
+    }
+    
+    .font-body {
+      font-family: 'Manrope', sans-serif;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .card-lift {
+      transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(48, 37, 30, 0.10);
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso font-body antialiased selection:bg-rust selection:text-milk min-h-screen flex flex-col justify-between">
+  <!-- Accessibility Skip Link -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header border-b border-border-warm bg-cream/95 backdrop-blur-sm sticky top-0 z-40 transition-colors">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12 py-4 sm:py-5">
+      <!-- Logo -->
+      <a href="./index.html" class="brand inline-flex shrink-0 items-center gap-3 focus-visible:outline-rust focus-visible:outline-2" aria-label="CoffeeConnects home">
+        <svg class="w-8 h-8 sm:w-9 sm:h-9 text-espresso stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/>
+          <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+          <path d="M4 21h14"/>
+          <path d="M8 3v3M12 2v4"/>
+        </svg>
+        <span class="text-xl sm:text-2xl font-extrabold tracking-[-0.04em] text-espresso">coffeeconnects<span class="text-rust">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 font-semibold text-sm" aria-label="Main navigation">
+        <a href="./index.html" class="text-espresso/70 hover:text-espresso transition-colors">Home</a>
+        <a href="./events.html" class="text-espresso/70 hover:text-espresso transition-colors">Events</a>
+        <a href="./community.html" class="text-espresso/70 hover:text-espresso transition-colors">Community</a>
+        <a href="./about.html" class="text-rust font-bold transition-colors" aria-current="page">About</a>
+        <a href="./membership.html" class="text-espresso/70 hover:text-espresso transition-colors">Membership</a>
+        <a href="./contact.html" class="text-espresso/70 hover:text-espresso transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop Right CTAs -->
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="mailto:connect@vasu-kut.com?subject=Login%20to%20CoffeeConnects" class="text-sm font-bold text-espresso hover:text-rust transition-colors">Log in</a>
+        <a href="./index.html#membership" class="btn-pill bg-honey hover:bg-[#ecc259] text-espresso px-6 py-2.5 text-sm shadow-sm cursor-pointer">
+          <span>Join the community</span>
+          <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <details class="mobile-menu lg:hidden">
+        <summary aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </summary>
+        <nav aria-label="Mobile navigation" class="mobile-menu-panel bg-cream border border-border-warm rounded-2xl p-4 shadow-xl">
+          <a href="./index.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Home</a>
+          <a href="./events.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Events</a>
+          <a href="./community.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Community</a>
+          <a href="./about.html" class="text-rust font-bold py-2 px-3 rounded-lg bg-sand/60" aria-current="page">About</a>
+          <a href="./membership.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Membership</a>
+          <a href="./contact.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Contact</a>
+          <hr class="my-2 border-border-warm">
+          <a href="mailto:connect@vasu-kut.com?subject=Login%20to%20CoffeeConnects" class="text-espresso/80 font-bold py-2 px-3 rounded-lg hover:bg-sand/40">Log in</a>
+          <a href="./membership.html" class="btn-pill bg-honey text-espresso px-5 py-2.5 text-sm mt-2 justify-center w-full">
+            <span>Join the community</span>
+            <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <!-- Main Content Landmark -->
+  <main id="main" class="flex-1">
+
+    <!-- HERO SECTION -->
+    <section aria-labelledby="about-hero-title" class="pt-10 sm:pt-14 pb-12 sm:pb-16">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="max-w-3xl">
+          <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">A place to find your people</span>
+          
+          <h1 id="about-hero-title" class="font-display text-5xl sm:text-6xl lg:text-[70px] font-extrabold leading-[1.04] tracking-[-0.035em] text-espresso mt-3 mb-4">
+            Coffee tastes better together.
+          </h1>
+          
+          <p class="text-lg sm:text-xl text-espresso/75 font-medium leading-relaxed">
+            A welcoming café for work, ideas and connection.
+          </p>
+        </div>
+
+        <!-- DUAL MISSION & VISION CARDS -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 mt-10 sm:mt-12">
+          
+          <!-- Card 1: Our Mission -->
+          <article class="bg-paper border border-border-warm rounded-[28px] sm:rounded-[32px] p-8 sm:p-10 shadow-xs card-lift flex flex-col justify-between">
+            <div>
+              <!-- Heart icon in honey rounded square -->
+              <div class="w-12 h-12 rounded-xl bg-honey text-espresso flex items-center justify-center shrink-0 mb-6 shadow-xs" aria-hidden="true">
+                <svg class="w-6 h-6 stroke-current stroke-[1.8] fill-none" viewBox="0 0 24 24">
+                  <path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20Z"/>
+                </svg>
+              </div>
+
+              <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase block mb-2">Our Mission</span>
+              
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-espresso tracking-tight mb-4">
+                Make room for connection.
+              </h2>
+              
+              <p class="text-sm sm:text-base text-espresso/70 leading-relaxed">
+                Bring people together through thoughtful coffee, comfortable space, and conversations that make an ordinary day feel more meaningful.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2: Our Vision (Dark Espresso Accent) -->
+          <article class="bg-espresso text-milk rounded-[28px] sm:rounded-[32px] p-8 sm:p-10 shadow-xl card-lift flex flex-col justify-between">
+            <div>
+              <!-- Star icon in dark rounded square -->
+              <div class="w-12 h-12 rounded-xl bg-[#3E3128] text-honey border border-white/10 flex items-center justify-center shrink-0 mb-6 shadow-xs" aria-hidden="true">
+                <svg class="w-6 h-6 stroke-current stroke-[1.8] fill-none" viewBox="0 0 24 24">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </div>
+
+              <span class="text-xs font-extrabold tracking-[0.14em] text-honey uppercase block mb-2">Our Vision</span>
+              
+              <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-milk tracking-tight mb-4">
+                A community worth coming back to.
+              </h2>
+              
+              <p class="text-sm sm:text-base text-milk/75 leading-relaxed font-normal">
+                Grow a welcoming café community where students, professionals and creators feel at home, and find their next big idea.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: WHAT MATTERS TO US (VALUES) -->
+    <section aria-labelledby="values-title" class="py-14 sm:py-20 lg:py-24 border-t border-border-warm/60">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          
+          <!-- Left Column: Heading -->
+          <div class="lg:col-span-5">
+            <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">What matters to us</span>
+            <h2 id="values-title" class="font-display text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] font-extrabold text-espresso mt-2">
+              A good cup is just the beginning.
+            </h2>
+          </div>
+
+          <!-- Right Column: 4 Value Rows -->
+          <div class="lg:col-span-7 divide-y divide-border-warm">
+            
+            <!-- Value Item 1: Warmth, always -->
+            <div class="py-5 sm:py-6 flex items-center justify-between gap-4 group transition">
+              <div class="flex items-center gap-4 sm:gap-5">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-honey text-espresso flex items-center justify-center shrink-0 shadow-xs" aria-hidden="true">
+                  <svg class="w-5 h-5 stroke-current stroke-[1.8] fill-none" viewBox="0 0 24 24">
+                    <path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20Z"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base sm:text-lg font-bold text-espresso group-hover:text-rust transition-colors">Warmth, always</h3>
+                  <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Every guest feels welcome, for ten minutes or the whole afternoon.</p>
+                </div>
+              </div>
+              <svg class="w-5 h-5 text-rust/60 group-hover:text-rust group-hover:translate-x-1 transition shrink-0 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </div>
+
+            <!-- Value Item 2: Curiosity and ideas -->
+            <div class="py-5 sm:py-6 flex items-center justify-between gap-4 group transition">
+              <div class="flex items-center gap-4 sm:gap-5">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-honey text-espresso flex items-center justify-center shrink-0 shadow-xs" aria-hidden="true">
+                  <svg class="w-5 h-5 stroke-current stroke-[1.8] fill-none" viewBox="0 0 24 24">
+                    <path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-1 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1.3.5 2.5 1.5 3.5.8.8 1.3 1.5 1.5 2.5"/>
+                    <path d="M9 18h6M10 22h4"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base sm:text-lg font-bold text-espresso group-hover:text-rust transition-colors">Curiosity and ideas</h3>
+                  <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Give new thoughts and good questions a place to land.</p>
+                </div>
+              </div>
+              <svg class="w-5 h-5 text-rust/60 group-hover:text-rust group-hover:translate-x-1 transition shrink-0 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </div>
+
+            <!-- Value Item 3: Community over crowd -->
+            <div class="py-5 sm:py-6 flex items-center justify-between gap-4 group transition">
+              <div class="flex items-center gap-4 sm:gap-5">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-honey text-espresso flex items-center justify-center shrink-0 shadow-xs" aria-hidden="true">
+                  <svg class="w-5 h-5 stroke-current stroke-[1.8] fill-none" viewBox="0 0 24 24">
+                    <circle cx="9" cy="8" r="3.5"/>
+                    <path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/>
+                    <path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .6 3.2 2.3 3.5 5.2"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base sm:text-lg font-bold text-espresso group-hover:text-rust transition-colors">Community over crowd</h3>
+                  <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Real conversations and thoughtful connection.</p>
+                </div>
+              </div>
+              <svg class="w-5 h-5 text-rust/60 group-hover:text-rust group-hover:translate-x-1 transition shrink-0 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </div>
+
+            <!-- Value Item 4: Space for your day -->
+            <div class="py-5 sm:py-6 flex items-center justify-between gap-4 group transition">
+              <div class="flex items-center gap-4 sm:gap-5">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-honey text-espresso flex items-center justify-center shrink-0 shadow-xs" aria-hidden="true">
+                  <svg class="w-5 h-5 stroke-current stroke-[1.8] fill-none" viewBox="0 0 24 24">
+                    <path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/>
+                    <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+                    <path d="M4 21h14"/>
+                    <path d="M8 3v3M12 2v4"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="text-base sm:text-lg font-bold text-espresso group-hover:text-rust transition-colors">Space for your day</h3>
+                  <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Focus, meet, study or simply slow down for a while.</p>
+                </div>
+              </div>
+              <svg class="w-5 h-5 text-rust/60 group-hover:text-rust group-hover:translate-x-1 transition shrink-0 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"/>
+              </svg>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: THE PEOPLE BEHIND THE CUPS -->
+    <section aria-labelledby="team-title" class="bg-sand py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        
+        <!-- Header -->
+        <div class="mb-8 sm:mb-10">
+          <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">The people behind the cups</span>
+          <h2 id="team-title" class="font-display text-3xl sm:text-4xl font-extrabold text-espresso mt-2">
+            Your people. Your kind of place.
+          </h2>
+        </div>
+
+        <!-- 4 People Cards (Horizontal Pill Card format from design with REAL PHOTOGRAPHY) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          
+          <!-- Person 1: Aarav Mehta -->
+          <article class="bg-paper border border-border-warm rounded-[22px] p-4 sm:p-4.5 flex items-center gap-4 shadow-xs card-lift">
+            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=140&h=140&q=80" alt="Aarav Mehta" class="w-14 h-14 rounded-full object-cover shrink-0 ring-2 ring-border-warm shadow-xs">
+            <div class="leading-snug">
+              <h3 class="font-bold text-base text-espresso">Aarav Mehta</h3>
+              <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Student</p>
+            </div>
+          </article>
+
+          <!-- Person 2: Priya Sharma -->
+          <article class="bg-paper border border-border-warm rounded-[22px] p-4 sm:p-4.5 flex items-center gap-4 shadow-xs card-lift">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=140&h=140&q=80" alt="Priya Sharma" class="w-14 h-14 rounded-full object-cover shrink-0 ring-2 ring-border-warm shadow-xs">
+            <div class="leading-snug">
+              <h3 class="font-bold text-base text-espresso">Priya Sharma</h3>
+              <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Founder</p>
+            </div>
+          </article>
+
+          <!-- Person 3: Rohan Verma -->
+          <article class="bg-paper border border-border-warm rounded-[22px] p-4 sm:p-4.5 flex items-center gap-4 shadow-xs card-lift">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=140&h=140&q=80" alt="Rohan Verma" class="w-14 h-14 rounded-full object-cover shrink-0 ring-2 ring-border-warm shadow-xs">
+            <div class="leading-snug">
+              <h3 class="font-bold text-base text-espresso">Rohan Verma</h3>
+              <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Professional</p>
+            </div>
+          </article>
+
+          <!-- Person 4: Ananya Singh -->
+          <article class="bg-paper border border-border-warm rounded-[22px] p-4 sm:p-4.5 flex items-center gap-4 shadow-xs card-lift">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=140&h=140&q=80" alt="Ananya Singh" class="w-14 h-14 rounded-full object-cover shrink-0 ring-2 ring-border-warm shadow-xs">
+            <div class="leading-snug">
+              <h3 class="font-bold text-base text-espresso">Ananya Singh</h3>
+              <p class="text-xs sm:text-sm text-espresso/70 mt-0.5">Creator</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: CTA BANNER (COME AS YOU ARE. LET'S CATCH UP!) -->
+    <section aria-labelledby="cta-title" class="py-14 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="relative overflow-hidden rounded-[32px] bg-honey p-8 sm:p-12 lg:p-14 shadow-sm flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          
+          <!-- Decorative Background Ambient Circle -->
+          <div class="absolute -right-20 -top-28 w-96 h-96 rounded-full bg-[#FADA84] pointer-events-none" aria-hidden="true"></div>
+          
+          <!-- Banner Copy -->
+          <div class="relative z-10 max-w-2xl">
+            <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">Your seat at the table is waiting</span>
+            <h2 id="cta-title" class="font-display text-3xl sm:text-4xl lg:text-[42px] leading-[1.08] font-extrabold text-espresso mt-3">
+              Come as you are. Let’s Catch Up!
+            </h2>
+          </div>
+
+          <!-- Banner Action Buttons -->
+          <div class="relative z-10 flex flex-wrap items-center gap-3.5">
+            <a href="./index.html#membership" class="btn-pill bg-espresso hover:bg-rust text-milk font-bold px-7 py-3.5 text-base shadow-md cursor-pointer">
+              <span>Join the community</span>
+              <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="./contact.html" class="btn-pill border-2 border-espresso text-espresso hover:bg-espresso/10 font-bold px-7 py-3.5 text-base">
+              <span>Visit us</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="border-t border-border-warm pt-8 pb-10 bg-cream">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+      <!-- Main Footer Row -->
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 text-sm text-espresso/70 font-semibold text-center lg:text-left">
+        
+        <!-- Left: Brand Logo + Slogan -->
+        <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
+          <a href="./index.html" class="inline-flex items-center gap-2.5 text-espresso" aria-label="CoffeeConnects home">
+            <svg class="w-7 h-7 text-espresso stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/>
+              <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+              <path d="M4 21h14"/>
+              <path d="M8 3v3M12 2v4"/>
+            </svg>
+            <span class="text-xl font-extrabold tracking-[-0.04em] text-espresso">coffeeconnects<span class="text-rust">.</span></span>
+          </a>
+          <span class="hidden sm:inline text-border-warm" aria-hidden="true">·</span>
+          <span>Coffee + Conversations + Community.</span>
+        </div>
+
+        <!-- Center: Navigation Links -->
+        <nav class="flex flex-wrap justify-center items-center gap-6" aria-label="Footer navigation">
+          <a href="./index.html" class="hover:text-rust transition-colors">Home</a>
+          <a href="./about.html" class="text-espresso font-bold hover:text-rust transition-colors" aria-current="page">About</a>
+          <a href="./community.html" class="hover:text-rust transition-colors">Community</a>
+          <a href="./events.html" class="hover:text-rust transition-colors">Events</a>
+          <a href="./membership.html" class="hover:text-rust transition-colors">Membership</a>
+          <a href="./contact.html" class="hover:text-rust transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right: Location / Say Hello -->
+        <div class="text-center lg:text-right">
+          <a href="mailto:connect@vasu-kut.com?subject=Hello%20CoffeeConnects" class="hover:text-rust transition-colors">
+            Say Hello · IIM Lucknow Incubation Centre, Lucknow
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Illustrative Concept Disclaimer -->
+      <p class="text-center text-xs text-[#A39689] pt-8">
+        Concept preview · names, numbers and events are illustrative
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7ce68">
+  <meta name="description" content="A little closer to your community. Find your people and make the most of every visit with CoffeeConnects membership.">
+  <meta property="og:title" content="Membership — CoffeeConnects">
+  <meta property="og:description" content="A little closer to your community. Free community tier and CoffeeConnects+ concept.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coffeeconnects.vercel.app/membership.html">
+  <title>Membership — CoffeeConnects</title>
+  <link rel="canonical" href="https://coffeeconnects.vercel.app/membership.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS compiled stylesheet with cache-buster -->
+  <link rel="stylesheet" href="./assets/styles.css?v=5.0">
+  
+  <style>
+    :root {
+      --color-honey: #f7ce68;
+      --color-espresso: #30251e;
+      --color-rust: #9a381e;
+      --color-milk: #fff7e7;
+      --color-cream: #fbf8f1;
+      --color-sand: #f2eadc;
+      --color-paper: #fffdf8;
+      --color-border-warm: #e8dfd2;
+      --color-muted-coffee: #75685f;
+    }
+    
+    body {
+      background-color: var(--color-cream);
+      color: var(--color-espresso);
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow-x: hidden;
+      min-width: 320px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    .font-display {
+      font-family: 'Bricolage Grotesque', 'Bricolage', sans-serif;
+      letter-spacing: -0.035em;
+    }
+    
+    .font-body {
+      font-family: 'Manrope', sans-serif;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .card-lift {
+      transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(48, 37, 30, 0.10);
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso font-body antialiased selection:bg-rust selection:text-milk min-h-screen flex flex-col justify-between">
+  <!-- Accessibility Skip Link -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header border-b border-border-warm bg-cream/95 backdrop-blur-sm sticky top-0 z-40 transition-colors">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12 py-4 sm:py-5">
+      <!-- Logo -->
+      <a href="./index.html" class="brand inline-flex shrink-0 items-center gap-3 focus-visible:outline-rust focus-visible:outline-2" aria-label="CoffeeConnects home">
+        <svg class="w-8 h-8 sm:w-9 sm:h-9 text-espresso stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/>
+          <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+          <path d="M4 21h14"/>
+          <path d="M8 3v3M12 2v4"/>
+        </svg>
+        <span class="text-xl sm:text-2xl font-extrabold tracking-[-0.04em] text-espresso">coffeeconnects<span class="text-rust">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 font-semibold text-sm" aria-label="Main navigation">
+        <a href="./index.html" class="text-espresso/70 hover:text-espresso transition-colors">Home</a>
+        <a href="./events.html" class="text-espresso/70 hover:text-espresso transition-colors">Events</a>
+        <a href="./community.html" class="text-espresso/70 hover:text-espresso transition-colors">Community</a>
+        <a href="./about.html" class="text-espresso/70 hover:text-espresso transition-colors">About</a>
+        <a href="./membership.html" class="text-rust font-bold transition-colors" aria-current="page">Membership</a>
+        <a href="./contact.html" class="text-espresso/70 hover:text-espresso transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop Right CTAs -->
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="mailto:connect@vasu-kut.com?subject=Login%20to%20CoffeeConnects" class="text-sm font-bold text-espresso hover:text-rust transition-colors">Log in</a>
+        <button type="button" onclick="openJoinModal()" class="btn-pill bg-honey hover:bg-[#ecc259] text-espresso px-6 py-2.5 text-sm shadow-sm cursor-pointer">
+          <span>Join the community</span>
+          <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <details class="mobile-menu lg:hidden">
+        <summary aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </summary>
+        <nav aria-label="Mobile navigation" class="mobile-menu-panel bg-cream border border-border-warm rounded-2xl p-4 shadow-xl">
+          <a href="./index.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Home</a>
+          <a href="./events.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Events</a>
+          <a href="./community.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Community</a>
+          <a href="./about.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">About</a>
+          <a href="./membership.html" class="text-rust font-bold py-2 px-3 rounded-lg bg-sand/60" aria-current="page">Membership</a>
+          <a href="./contact.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Contact</a>
+          <hr class="my-2 border-border-warm">
+          <a href="mailto:connect@vasu-kut.com?subject=Login%20to%20CoffeeConnects" class="text-espresso/80 font-bold py-2 px-3 rounded-lg hover:bg-sand/40">Log in</a>
+          <button type="button" onclick="openJoinModal()" class="btn-pill bg-honey text-espresso px-5 py-2.5 text-sm mt-2 justify-center w-full cursor-pointer">
+            <span>Join the community</span>
+            <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <!-- Main Content Landmark -->
+  <main id="main" class="flex-1">
+
+    <!-- HERO SECTION: A LITTLE CLOSER TO YOUR COMMUNITY -->
+    <section aria-labelledby="membership-hero-title" class="pt-10 sm:pt-14 pb-14 sm:pb-20">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="max-w-3xl mb-10 sm:mb-12">
+          <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">Make yourself at home</span>
+          
+          <h1 id="membership-hero-title" class="font-display text-5xl sm:text-6xl lg:text-[68px] font-extrabold leading-[1.04] tracking-[-0.035em] text-espresso mt-3 mb-3">
+            A little closer to your community.
+          </h1>
+          
+          <p class="text-base sm:text-lg text-espresso/75 font-medium leading-relaxed">
+            Find your people. Make the most of every visit.
+          </p>
+        </div>
+
+        <!-- TWO TIER CARDS GRID -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 max-w-5xl">
+          
+          <!-- Card 1: Community (Free Open Door) -->
+          <article class="bg-paper border border-border-warm rounded-[32px] p-8 sm:p-10 shadow-xs card-lift flex flex-col justify-between">
+            <div>
+              <!-- Header Row -->
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">Open Door</span>
+                <span class="text-[10px] font-extrabold tracking-wider uppercase px-3 py-1 rounded-full bg-espresso text-milk">
+                  Free
+                </span>
+              </div>
+
+              <!-- Title & Tagline -->
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-espresso mb-1">
+                Community
+              </h2>
+              <p class="text-sm font-semibold text-espresso/70 mb-8">
+                Stay in the loop.
+              </p>
+
+              <!-- Feature Checklist -->
+              <ul class="space-y-4 text-sm sm:text-base font-semibold text-espresso/90 mb-8" aria-label="Community Tier Features">
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-[#FBE9B5] text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Browse events and RSVP</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-[#FBE9B5] text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Join interest circles</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-[#FBE9B5] text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Community feed and open tables</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-[#FBE9B5] text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Your own member profile</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- CTA Button -->
+            <a href="./community.html" class="btn-pill bg-espresso hover:bg-rust text-milk font-bold text-sm w-full py-3.5 justify-center shadow-xs cursor-pointer">
+              <span>Explore community</span>
+              <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <!-- Card 2: CoffeeConnects+ (Membership Concept - Dark Accent) -->
+          <article class="bg-espresso text-milk rounded-[32px] p-8 sm:p-10 shadow-xl card-lift flex flex-col justify-between">
+            <div>
+              <!-- Header Row -->
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="text-xs font-extrabold tracking-[0.14em] text-honey uppercase">Membership Concept</span>
+                <span class="text-[10px] font-extrabold tracking-wider uppercase px-3 py-1 rounded-full bg-[#3E3128] text-honey border border-honey/20">
+                  Concept
+                </span>
+              </div>
+
+              <!-- Title & Tagline -->
+              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-honey mb-1">
+                CoffeeConnects+
+              </h2>
+              <p class="text-sm font-semibold text-milk/75 mb-8">
+                A deeper seat at the table.
+              </p>
+
+              <!-- Feature Checklist -->
+              <ul class="space-y-4 text-sm sm:text-base font-semibold text-milk/90 mb-8" aria-label="CoffeeConnects Plus Features">
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-honey text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Member-only sessions</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-honey text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Perks · details to confirm</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-honey text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Priority RSVP for popular events</span>
+                </li>
+                <li class="flex items-center gap-3">
+                  <span class="w-5 h-5 rounded-full bg-honey text-espresso flex items-center justify-center shrink-0 text-xs font-bold" aria-hidden="true">✓</span>
+                  <span>Help shape the community</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- CTA Button -->
+            <button type="button" onclick="openWaitlistModal()" class="btn-pill bg-honey hover:bg-[#ecc259] text-espresso font-bold text-sm w-full py-3.5 justify-center shadow-xs cursor-pointer">
+              <span>Coming soon</span>
+              <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </article>
+
+        </div>
+
+        <!-- Small Disclaimer Draft Note -->
+        <p class="text-xs text-espresso/60 mt-6 max-w-5xl">
+          Plans, pricing and benefits are a discussion draft · not approved.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 2: BE KNOWN FOR WHAT YOU'RE INTO (MEMBER PROFILE SHOWCASE) -->
+    <section aria-labelledby="profile-showcase-title" class="bg-sand py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          
+          <!-- Left Column: Copy -->
+          <div class="lg:col-span-6">
+            <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">Your member profile</span>
+            
+            <h2 id="profile-showcase-title" class="font-display text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] font-extrabold text-espresso mt-3 mb-4">
+              Be known for what you’re into.
+            </h2>
+            
+            <p class="text-base sm:text-lg text-espresso/75 font-medium leading-relaxed max-w-lg">
+              Every member gets a profile with their interests, circles and gatherings, so conversations start easily.
+            </p>
+          </div>
+
+          <!-- Right Column: Interactive Profile Card Preview (REAL PHOTOGRAPHY) -->
+          <div class="lg:col-span-6 flex justify-center lg:justify-end">
+            <div class="bg-paper border border-border-warm rounded-[28px] p-6 sm:p-8 shadow-md card-lift w-full max-w-lg">
+              <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5 sm:gap-6">
+                <!-- Real Photography Avatar of Priya Sharma -->
+                <div class="relative shrink-0">
+                  <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=160&h=160&q=80" alt="Priya Sharma" class="w-20 h-20 rounded-full object-cover ring-2 ring-border-warm shadow-xs">
+                  <span class="absolute bottom-0 right-0 w-4 h-4 rounded-full bg-[#7BD389] ring-2 ring-paper" title="Active member"></span>
+                </div>
+
+                <!-- Profile Info -->
+                <div class="leading-tight text-center sm:text-left flex-1">
+                  <h3 class="font-display text-xl font-bold text-espresso">Priya Sharma</h3>
+                  <p class="text-xs text-espresso/60 mt-0.5">Founder · Chaiwala Labs · Lucknow</p>
+                  
+                  <!-- Tag Chips -->
+                  <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 mt-3 mb-5">
+                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-honey/40 border border-[#F2D58A] text-espresso">
+                      Startups
+                    </span>
+                    <span class="text-xs font-semibold px-3 py-1 rounded-full bg-sand/60 border border-border-warm text-espresso">
+                      Growth
+                    </span>
+                    <span class="text-xs font-semibold px-3 py-1 rounded-full bg-sand/60 border border-border-warm text-espresso">
+                      Mentoring
+                    </span>
+                  </div>
+
+                  <!-- Profile Stats -->
+                  <div class="flex items-center justify-center sm:justify-start gap-6 border-t border-border-warm/70 pt-4 text-center sm:text-left">
+                    <div>
+                      <span class="font-display text-lg sm:text-xl font-extrabold text-espresso block">12</span>
+                      <span class="text-[11px] font-semibold text-espresso/60 block">Gatherings</span>
+                    </div>
+                    <div>
+                      <span class="font-display text-lg sm:text-xl font-extrabold text-espresso block">4</span>
+                      <span class="text-[11px] font-semibold text-espresso/60 block">Circles</span>
+                    </div>
+                    <div>
+                      <span class="font-display text-lg sm:text-xl font-extrabold text-espresso block">86</span>
+                      <span class="text-[11px] font-semibold text-espresso/60 block">Connections</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CTA BANNER (READY TO PULL UP A CHAIR?) -->
+    <section aria-labelledby="cta-title" class="py-14 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="relative overflow-hidden rounded-[32px] bg-honey p-8 sm:p-12 lg:p-14 shadow-sm flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+          
+          <!-- Decorative Background Ambient Circle -->
+          <div class="absolute -right-20 -top-28 w-96 h-96 rounded-full bg-[#FADA84] pointer-events-none" aria-hidden="true"></div>
+          
+          <!-- Banner Copy -->
+          <div class="relative z-10 max-w-2xl">
+            <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">Your seat at the table is waiting</span>
+            <h2 id="cta-title" class="font-display text-3xl sm:text-4xl lg:text-[42px] leading-[1.08] font-extrabold text-espresso mt-3">
+              Ready to pull up a chair?
+            </h2>
+          </div>
+
+          <!-- Banner Action Button -->
+          <div class="relative z-10 flex flex-wrap items-center gap-3.5">
+            <button type="button" onclick="openJoinModal()" class="btn-pill bg-espresso hover:bg-rust text-milk font-bold px-7 py-3.5 text-base shadow-md cursor-pointer">
+              <span>Join the community</span>
+              <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="border-t border-border-warm pt-8 pb-10 bg-cream">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 text-sm text-espresso/70 font-semibold text-center lg:text-left">
+        
+        <!-- Left: Brand Logo + Slogan -->
+        <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
+          <a href="./index.html" class="inline-flex items-center gap-2.5 text-espresso" aria-label="CoffeeConnects home">
+            <svg class="w-7 h-7 text-espresso stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/>
+              <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+              <path d="M4 21h14"/>
+              <path d="M8 3v3M12 2v4"/>
+            </svg>
+            <span class="text-xl font-extrabold tracking-[-0.04em] text-espresso">coffeeconnects<span class="text-rust">.</span></span>
+          </a>
+          <span class="hidden sm:inline text-border-warm" aria-hidden="true">·</span>
+          <span>Coffee + Conversations + Community.</span>
+        </div>
+
+        <!-- Center: Navigation Links -->
+        <nav class="flex flex-wrap justify-center items-center gap-6" aria-label="Footer navigation">
+          <a href="./index.html" class="hover:text-rust transition-colors">Home</a>
+          <a href="./about.html" class="hover:text-rust transition-colors">About</a>
+          <a href="./community.html" class="hover:text-rust transition-colors">Community</a>
+          <a href="./events.html" class="hover:text-rust transition-colors">Events</a>
+          <a href="./membership.html" class="text-espresso font-bold hover:text-rust transition-colors" aria-current="page">Membership</a>
+          <a href="./contact.html" class="hover:text-rust transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right: Location / Say Hello -->
+        <div class="text-center lg:text-right">
+          <a href="mailto:connect@vasu-kut.com?subject=Hello%20CoffeeConnects" class="hover:text-rust transition-colors">
+            Say Hello · IIM Lucknow Incubation Centre, Lucknow
+          </a>
+        </div>
+
+      </div>
+
+      <p class="text-center text-xs text-[#A39689] pt-8">
+        Concept preview · names, numbers and events are illustrative
+      </p>
+    </div>
+  </footer>
+
+  <!-- ======================================================== -->
+  <!-- MODAL: JOIN COMMUNITY / FREE MEMBERSHIP -->
+  <!-- ======================================================== -->
+  <div id="join-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-espresso/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="join-modal-title">
+    <div class="bg-paper border border-border-warm rounded-[28px] max-w-md w-full p-6 sm:p-8 shadow-2xl modal-animate relative">
+      <button type="button" onclick="closeJoinModal()" class="absolute right-5 top-5 text-espresso/60 hover:text-espresso w-8 h-8 rounded-full bg-sand/40 flex items-center justify-center font-bold text-lg cursor-pointer" aria-label="Close modal">✕</button>
+      
+      <div class="text-center mb-6">
+        <div class="w-12 h-12 rounded-full bg-honey text-espresso flex items-center justify-center mx-auto mb-3 shadow-xs">
+          <svg class="w-6 h-6 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.8"><path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M4 21h14"/><path d="M8 3v3M12 2v4"/></svg>
+        </div>
+        <h3 id="join-modal-title" class="font-display text-2xl font-bold text-espresso">Join CoffeeConnects</h3>
+        <p class="text-xs text-espresso/70 mt-1">Free open-door membership for founders, creators & students.</p>
+      </div>
+
+      <form onsubmit="handleJoinSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-espresso mb-1">Your Full Name:</label>
+          <input type="text" required placeholder="e.g. Alex Morgan" class="w-full text-sm p-3 rounded-xl border border-border-warm bg-cream focus:outline-rust text-espresso font-medium">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-espresso mb-1">Email or Phone:</label>
+          <input type="text" required placeholder="you@company.com" class="w-full text-sm p-3 rounded-xl border border-border-warm bg-cream focus:outline-rust text-espresso font-medium">
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-espresso mb-1">Your Primary Circle:</label>
+          <select class="w-full text-sm p-3 rounded-xl border border-border-warm bg-cream focus:outline-rust text-espresso font-medium">
+            <option>Startups & Founders</option>
+            <option>Product & Tech</option>
+            <option>Design & Creative</option>
+            <option>Students & Researchers</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-pill bg-honey hover:bg-[#ecc259] text-espresso font-bold text-sm w-full py-3.5 shadow-sm justify-center cursor-pointer">
+          <span>Get Free Membership Pass</span> ☕
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================== -->
+  <!-- MODAL: COFFEE CONNECT PLUS WAITLIST -->
+  <!-- ======================================================== -->
+  <div id="waitlist-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-espresso/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="waitlist-title">
+    <div class="bg-paper border border-border-warm rounded-[28px] max-w-md w-full p-6 sm:p-8 shadow-2xl modal-animate relative">
+      <button type="button" onclick="closeWaitlistModal()" class="absolute right-5 top-5 text-espresso/60 hover:text-espresso w-8 h-8 rounded-full bg-sand/40 flex items-center justify-center font-bold text-lg cursor-pointer" aria-label="Close modal">✕</button>
+      
+      <div class="text-center mb-6">
+        <div class="w-12 h-12 rounded-full bg-espresso text-honey flex items-center justify-center mx-auto mb-3 shadow-xs">
+          <span class="font-display font-bold text-xl">☕+</span>
+        </div>
+        <h3 id="waitlist-title" class="font-display text-2xl font-bold text-espresso">CoffeeConnects+ Waitlist</h3>
+        <p class="text-xs text-espresso/70 mt-1">Get early access when member-only perks and private table sessions launch.</p>
+      </div>
+
+      <form onsubmit="handleWaitlistSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-espresso mb-1">Your Email:</label>
+          <input type="email" required placeholder="you@company.com" class="w-full text-sm p-3 rounded-xl border border-border-warm bg-cream focus:outline-rust text-espresso font-medium">
+        </div>
+        <button type="submit" class="btn-pill bg-espresso hover:bg-rust text-milk font-bold text-sm w-full py-3.5 shadow-md justify-center cursor-pointer">
+          <span>Join VIP Waitlist</span> ✨
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-notification" class="fixed bottom-6 right-6 z-50 hidden max-w-sm p-4 bg-espresso text-milk rounded-2xl shadow-2xl border border-honey/30 toast-animate flex items-center gap-3">
+    <span id="toast-icon" class="text-2xl">🎉</span>
+    <div>
+      <h4 id="toast-title" class="font-bold text-xs text-honey">Success</h4>
+      <p id="toast-message" class="text-xs text-milk/90 mt-0.5 font-medium"></p>
+    </div>
+  </div>
+
+  <!-- CLIENT SCRIPTS -->
+  <script>
+    function openJoinModal() {
+      document.getElementById('join-modal').classList.remove('hidden');
+    }
+    function closeJoinModal() {
+      document.getElementById('join-modal').classList.add('hidden');
+    }
+    function handleJoinSubmit(e) {
+      e.preventDefault();
+      closeJoinModal();
+      showToast('Welcome Member!', 'Your community membership pass is ready. See you at the café!', '☕');
+    }
+
+    function openWaitlistModal() {
+      document.getElementById('waitlist-modal').classList.remove('hidden');
+    }
+    function closeWaitlistModal() {
+      document.getElementById('waitlist-modal').classList.add('hidden');
+    }
+    function handleWaitlistSubmit(e) {
+      e.preventDefault();
+      closeWaitlistModal();
+      showToast('You’re on the list!', 'We’ll notify you first when CoffeeConnects+ launches in Lucknow.', '✨');
+    }
+
+    // Toast Utility
+    var toastTimer;
+    function showToast(title, message, icon) {
+      var toast = document.getElementById('toast-notification');
+      document.getElementById('toast-title').textContent = title;
+      document.getElementById('toast-message').textContent = message;
+      document.getElementById('toast-icon').textContent = icon || '🎉';
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() {
+        toast.classList.add('hidden');
+      }, 4000);
+    }
+  </script>
+</body>
+</html>
