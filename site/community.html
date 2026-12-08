@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7ce68">
+  <meta name="description" content="Discover gatherings, live conversations over coffee, and members at CoffeeConnects. Meet over coffee, share ideas and find your people.">
+  <meta property="og:title" content="Community — CoffeeConnects">
+  <meta property="og:description" content="Find your kind of gathering. Meet over coffee, share ideas and find your people.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coffeeconnects.vercel.app/community.html">
+  <title>Community — CoffeeConnects</title>
+  <link rel="canonical" href="https://coffeeconnects.vercel.app/community.html">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS compiled stylesheet with cache-buster -->
+  <link rel="stylesheet" href="./assets/styles.css?v=5.0">
+  
+  <style>
+    :root {
+      --color-honey: #f7ce68;
+      --color-espresso: #30251e;
+      --color-rust: #9a381e;
+      --color-milk: #fff7e7;
+      --color-cream: #fbf8f1;
+      --color-sand: #f2eadc;
+      --color-paper: #fffdf8;
+      --color-border-warm: #e8dfd2;
+      --color-muted-coffee: #75685f;
+    }
+    
+    body {
+      background-color: var(--color-cream);
+      color: var(--color-espresso);
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow-x: hidden;
+      min-width: 320px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    .font-display {
+      font-family: 'Bricolage Grotesque', 'Bricolage', sans-serif;
+      letter-spacing: -0.035em;
+    }
+    
+    .font-body {
+      font-family: 'Manrope', sans-serif;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border-radius: 9999px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .card-lift {
+      transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-lift:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(48, 37, 30, 0.10);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso font-body antialiased selection:bg-rust selection:text-milk min-h-screen flex flex-col justify-between">
+  <!-- Accessibility Skip Link -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- Header / Navigation Bar -->
+  <header class="site-header border-b border-border-warm bg-cream/95 backdrop-blur-sm sticky top-0 z-40 transition-colors">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-8 lg:px-12 py-4 sm:py-5">
+      <!-- Logo -->
+      <a href="./index.html" class="brand inline-flex shrink-0 items-center gap-3 focus-visible:outline-rust focus-visible:outline-2" aria-label="CoffeeConnects home">
+        <svg class="w-8 h-8 sm:w-9 sm:h-9 text-espresso stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/>
+          <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+          <path d="M4 21h14"/>
+          <path d="M8 3v3M12 2v4"/>
+        </svg>
+        <span class="text-xl sm:text-2xl font-extrabold tracking-[-0.04em] text-espresso">coffeeconnects<span class="text-rust">.</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-8 font-semibold text-sm" aria-label="Main navigation">
+        <a href="./index.html" class="text-espresso/70 hover:text-espresso transition-colors">Home</a>
+        <a href="./events.html" class="text-espresso/70 hover:text-espresso transition-colors">Events</a>
+        <a href="./community.html" class="text-rust font-bold transition-colors" aria-current="page">Community</a>
+        <a href="./about.html" class="text-espresso/70 hover:text-espresso transition-colors">About</a>
+        <a href="./membership.html" class="text-espresso/70 hover:text-espresso transition-colors">Membership</a>
+        <a href="./contact.html" class="text-espresso/70 hover:text-espresso transition-colors">Contact</a>
+      </nav>
+
+      <!-- Desktop Right CTAs -->
+      <div class="hidden lg:flex items-center gap-6">
+        <a href="mailto:connect@vasu-kut.com?subject=Login%20to%20CoffeeConnects" class="text-sm font-bold text-espresso hover:text-rust transition-colors">Log in</a>
+        <a href="./index.html#membership" class="btn-pill bg-honey hover:bg-[#ecc259] text-espresso px-6 py-2.5 text-sm shadow-sm cursor-pointer">
+          <span>Join the community</span>
+          <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <details class="mobile-menu lg:hidden">
+        <summary aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </summary>
+        <nav aria-label="Mobile navigation" class="mobile-menu-panel bg-cream border border-border-warm rounded-2xl p-4 shadow-xl">
+          <a href="./index.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Home</a>
+          <a href="./events.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Events</a>
+          <a href="./community.html" class="text-rust font-bold py-2 px-3 rounded-lg bg-sand/60" aria-current="page">Community</a>
+          <a href="./about.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">About</a>
+          <a href="./membership.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Membership</a>
+          <a href="./contact.html" class="text-espresso/80 font-semibold py-2 px-3 rounded-lg hover:bg-sand/40">Contact</a>
+          <hr class="my-2 border-border-warm">
+          <a href="mailto:connect@vasu-kut.com?subject=Login%20to%20CoffeeConnects" class="text-espresso/80 font-bold py-2 px-3 rounded-lg hover:bg-sand/40">Log in</a>
+          <a href="./index.html#membership" class="btn-pill bg-honey text-espresso px-5 py-2.5 text-sm mt-2 justify-center w-full">
+            <span>Join the community</span>
+            <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <!-- Main Content Landmark -->
+  <main id="main" class="flex-1">
+
+    <!-- HERO SECTION: FIND YOUR KIND OF GATHERING -->
+    <section aria-labelledby="community-hero-title" class="pt-10 sm:pt-14 pb-14 sm:pb-20 relative overflow-hidden">
+      <!-- Subtle ambient warm glow in background -->
+      <div class="pointer-events-none absolute -top-28 right-1/4 w-[500px] h-[500px] rounded-full bg-[radial-gradient(circle,_rgba(247,206,104,0.16)_0%,_rgba(251,248,241,0)_70%)] blur-3xl -z-10" aria-hidden="true"></div>
+
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="max-w-3xl mb-8 reveal-on-scroll">
+          <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">The more, the merrier · Gathering Circles</span>
+          
+          <h1 id="community-hero-title" class="font-display text-5xl sm:text-6xl lg:text-[68px] font-extrabold leading-[1.04] tracking-[-0.035em] text-espresso mt-3 mb-3">
+            Find your kind of gathering.
+          </h1>
+          
+          <p class="text-base sm:text-lg text-espresso/75 font-medium leading-relaxed">
+            Meet over coffee, share ideas and find your people.
+          </p>
+        </div>
+
+        <!-- Filter Chips -->
+        <div class="flex items-center gap-2 sm:gap-2.5 overflow-x-auto pb-2 mb-10 no-scrollbar reveal-on-scroll" role="tablist" aria-label="Gathering category filter">
+          <button type="button" class="gathering-filter-tab px-5 py-2 rounded-full font-bold text-sm bg-espresso text-milk transition-colors shadow-xs cursor-pointer" data-category="all" role="tab" aria-selected="true">
+            All Circles
+          </button>
+          <button type="button" class="gathering-filter-tab px-5 py-2 rounded-full font-bold text-sm bg-paper hover:bg-white text-espresso/70 hover:text-espresso border border-border-warm transition-colors cursor-pointer" data-category="meetups" role="tab" aria-selected="false">
+            ☕ Meetups
+          </button>
+          <button type="button" class="gathering-filter-tab px-5 py-2 rounded-full font-bold text-sm bg-paper hover:bg-white text-espresso/70 hover:text-espresso border border-border-warm transition-colors cursor-pointer" data-category="coffee" role="tab" aria-selected="false">
+            🫖 Coffee Sessions
+          </button>
+          <button type="button" class="gathering-filter-tab px-5 py-2 rounded-full font-bold text-sm bg-paper hover:bg-white text-espresso/70 hover:text-espresso border border-border-warm transition-colors cursor-pointer" data-category="workshops" role="tab" aria-selected="false">
+            🛠 Workshops
+          </button>
+          <button type="button" class="gathering-filter-tab px-5 py-2 rounded-full font-bold text-sm bg-paper hover:bg-white text-espresso/70 hover:text-espresso border border-border-warm transition-colors cursor-pointer" data-category="networking" role="tab" aria-selected="false">
+            ⚡ Networking
+          </button>
+        </div>
+
+        <!-- 4 Handcrafted Gathering Circles Grid (Luma & Meetup Inspired) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Circle 1: Meetups -->
+          <article class="gathering-card-item bg-paper border border-espresso/[0.08] rounded-[28px] overflow-hidden shadow-xs card-depth-subtle flex flex-col justify-between group transition-all reveal-on-scroll" data-category="meetups" style="transition-delay: 50ms;">
+            <div>
+              <!-- Candid Photography: Real friends connecting over coffee in cafe -->
+              <div class="h-[175px] relative overflow-hidden bg-sand">
+                <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=700&h=380&q=80" alt="Friends having pour-over coffee conversation in warm sunlit cafe" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-espresso/55 via-transparent to-black/10"></div>
+                
+                <span class="absolute left-3.5 bottom-3 px-2.5 py-0.5 rounded-full bg-honey/95 backdrop-blur-xs text-[10px] font-extrabold text-espresso uppercase tracking-wider shadow-xs">
+                  🔥 Flagship Circle
+                </span>
+              </div>
+
+              <!-- Body -->
+              <div class="p-6 pb-2">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-[11px] font-extrabold text-rust uppercase tracking-wider">Meetups & Socials</span>
+                  <span class="text-xs font-bold text-espresso/70">312 members</span>
+                </div>
+
+                <h3 class="font-display text-xl font-extrabold text-espresso group-hover:text-rust transition-colors leading-snug mb-2">
+                  Meet good people
+                </h3>
+
+                <p class="text-xs sm:text-[13px] text-espresso/75 leading-relaxed mb-4">
+                  Weekly open tables for newcomers, creators, and folks who just moved to Lucknow. No agenda — just great company.
+                </p>
+
+                <!-- Host line -->
+                <div class="flex items-center gap-2 py-2 px-2.5 rounded-xl bg-cream/80 border border-border-warm/60 mb-4 text-[11px] font-semibold text-espresso">
+                  <div class="flex -space-x-1.5 shrink-0" aria-hidden="true">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=60&h=60&q=80" alt="Priya" class="w-5 h-5 rounded-full object-cover ring-1 ring-border-warm">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=60&h=60&q=80" alt="Kabir" class="w-5 h-5 rounded-full object-cover ring-1 ring-border-warm">
+                  </div>
+                  <span class="truncate">Led by Priya S. & Kabir K.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer Strip -->
+            <div class="px-6 py-3.5 border-t border-border-warm/60 bg-sand/30 flex items-center justify-between text-xs font-bold">
+              <span class="text-espresso/70">3 upcoming tables</span>
+              <a href="#feed" class="text-rust hover:underline inline-flex items-center gap-1">
+                <span>Explore</span> <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Circle 2: Coffee Sessions -->
+          <article class="gathering-card-item bg-paper border border-espresso/[0.08] rounded-[28px] overflow-hidden shadow-xs card-depth-subtle flex flex-col justify-between group transition-all reveal-on-scroll" data-category="coffee" style="transition-delay: 150ms;">
+            <div>
+              <!-- Candid Photography: Artisanal pour-overs & brew bar -->
+              <div class="h-[175px] relative overflow-hidden bg-sand">
+                <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&h=380&q=80" alt="Artisanal pour-over coffee bar with friendly conversation" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-espresso/55 via-transparent to-black/10"></div>
+                
+                <span class="absolute left-3.5 bottom-3 px-2.5 py-0.5 rounded-full bg-paper/95 backdrop-blur-xs text-[10px] font-extrabold text-espresso uppercase tracking-wider shadow-xs border border-border-warm/60">
+                  ☕ Casual Tables
+                </span>
+              </div>
+
+              <!-- Body -->
+              <div class="p-6 pb-2">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-[11px] font-extrabold text-rust uppercase tracking-wider">Coffee & Tasting</span>
+                  <span class="text-xs font-bold text-espresso/70">204 members</span>
+                </div>
+
+                <h3 class="font-display text-xl font-extrabold text-espresso group-hover:text-rust transition-colors leading-snug mb-2">
+                  Make time to catch up
+                </h3>
+
+                <p class="text-xs sm:text-[13px] text-espresso/75 leading-relaxed mb-4">
+                  Unhurried morning pour-overs, single-origin cuppings, and casual coffee conversations. Bring a book or a friend.
+                </p>
+
+                <!-- Host line -->
+                <div class="flex items-center gap-2 py-2 px-2.5 rounded-xl bg-cream/80 border border-border-warm/60 mb-4 text-[11px] font-semibold text-espresso">
+                  <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=60&h=60&q=80" alt="Ishita" class="w-5 h-5 rounded-full object-cover ring-1 ring-border-warm shrink-0">
+                  <span class="truncate">Led by Ishita Rao · Visual Lead</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer Strip -->
+            <div class="px-6 py-3.5 border-t border-border-warm/60 bg-sand/30 flex items-center justify-between text-xs font-bold">
+              <span class="text-espresso/70">2 upcoming sessions</span>
+              <a href="#feed" class="text-rust hover:underline inline-flex items-center gap-1">
+                <span>Explore</span> <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Circle 3: Workshops -->
+          <article class="gathering-card-item bg-paper border border-espresso/[0.08] rounded-[28px] overflow-hidden shadow-xs card-depth-subtle flex flex-col justify-between group transition-all reveal-on-scroll" data-category="workshops" style="transition-delay: 250ms;">
+            <div>
+              <!-- Candid Photography: Collaborative workshop sprint -->
+              <div class="h-[175px] relative overflow-hidden bg-sand">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&h=380&q=80" alt="Collaborative workshop team around wooden table with laptops" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-espresso/55 via-transparent to-black/10"></div>
+                
+                <span class="absolute left-3.5 bottom-3 px-2.5 py-0.5 rounded-full bg-paper/95 backdrop-blur-xs text-[10px] font-extrabold text-espresso uppercase tracking-wider shadow-xs border border-border-warm/60">
+                  🛠 Skill Sprints
+                </span>
+              </div>
+
+              <!-- Body -->
+              <div class="p-6 pb-2">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-[11px] font-extrabold text-rust uppercase tracking-wider">Skill Sharing</span>
+                  <span class="text-xs font-bold text-espresso/70">176 members</span>
+                </div>
+
+                <h3 class="font-display text-xl font-extrabold text-espresso group-hover:text-rust transition-colors leading-snug mb-2">
+                  Learn together
+                </h3>
+
+                <p class="text-xs sm:text-[13px] text-espresso/75 leading-relaxed mb-4">
+                  Hands-on sprints: Figma design systems, code reviews, writing in public, and feedback from practitioners.
+                </p>
+
+                <!-- Host line -->
+                <div class="flex items-center gap-2 py-2 px-2.5 rounded-xl bg-cream/80 border border-border-warm/60 mb-4 text-[11px] font-semibold text-espresso">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=60&h=60&q=80" alt="Rohan" class="w-5 h-5 rounded-full object-cover ring-1 ring-border-warm shrink-0">
+                  <span class="truncate">Led by Rohan Verma · Product Lead</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer Strip -->
+            <div class="px-6 py-3.5 border-t border-border-warm/60 bg-sand/30 flex items-center justify-between text-xs font-bold">
+              <span class="text-espresso/70">1 upcoming workshop</span>
+              <a href="#feed" class="text-rust hover:underline inline-flex items-center gap-1">
+                <span>Explore</span> <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Circle 4: Networking -->
+          <article class="gathering-card-item bg-paper border border-espresso/[0.08] rounded-[28px] overflow-hidden shadow-xs card-depth-subtle flex flex-col justify-between group transition-all reveal-on-scroll" data-category="networking" style="transition-delay: 350ms;">
+            <div>
+              <!-- Candid Photography: Founders collaborating over filter coffee -->
+              <div class="h-[175px] relative overflow-hidden bg-sand">
+                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&h=380&q=80" alt="Founders collaborating over coffee and sketches" class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-espresso/55 via-transparent to-black/10"></div>
+                
+                <span class="absolute left-3.5 bottom-3 px-2.5 py-0.5 rounded-full bg-paper/95 backdrop-blur-xs text-[10px] font-extrabold text-espresso uppercase tracking-wider shadow-xs border border-border-warm/60">
+                  ⚡ Builders
+                </span>
+              </div>
+
+              <!-- Body -->
+              <div class="p-6 pb-2">
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <span class="text-[11px] font-extrabold text-rust uppercase tracking-wider">Founders & Tech</span>
+                  <span class="text-xs font-bold text-espresso/70">388 members</span>
+                </div>
+
+                <h3 class="font-display text-xl font-extrabold text-espresso group-hover:text-rust transition-colors leading-snug mb-2">
+                  Bring your next idea
+                </h3>
+
+                <p class="text-xs sm:text-[13px] text-espresso/75 leading-relaxed mb-4">
+                  Honest peer reviews, investor pitch decks, and tech co-founder matchmaking over steaming filter coffee.
+                </p>
+
+                <!-- Host line -->
+                <div class="flex items-center gap-2 py-2 px-2.5 rounded-xl bg-cream/80 border border-border-warm/60 mb-4 text-[11px] font-semibold text-espresso">
+                  <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=60&h=60&q=80" alt="Kabir" class="w-5 h-5 rounded-full object-cover ring-1 ring-border-warm shrink-0">
+                  <span class="truncate">Led by Kabir Khan · Tech & Ops</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer Strip -->
+            <div class="px-6 py-3.5 border-t border-border-warm/60 bg-sand/30 flex items-center justify-between text-xs font-bold">
+              <span class="text-espresso/70">2 upcoming tables</span>
+              <a href="#feed" class="text-rust hover:underline inline-flex items-center gap-1">
+                <span>Explore</span> <span>→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: CONVERSATIONS OVER COFFEE (LIVE FEED & SIDEBAR) -->
+    <section id="feed" aria-labelledby="feed-title" class="bg-sand py-16 sm:py-20 lg:py-24 border-y border-border-warm/60">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        
+        <!-- Header Row -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
+          <div>
+            <div class="inline-flex items-center gap-2 mb-1.5">
+              <span class="w-2 h-2 rounded-full bg-[#7BD389] animate-pulse" aria-hidden="true"></span>
+              <span class="text-xs font-extrabold tracking-[0.14em] text-rust uppercase">Live in the community</span>
+            </div>
+            <h2 id="feed-title" class="font-display text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] font-extrabold text-espresso tracking-tight">
+              Conversations over coffee.
+            </h2>
+            <p class="text-sm sm:text-base text-espresso/75 mt-1 font-medium max-w-xl">
+              Real thoughts, project drops, writing sessions, and table invites from members inside the café today.
+            </p>
+          </div>
+          <button type="button" onclick="openNewPostModal()" class="btn-pill bg-paper hover:bg-white text-espresso border border-border-warm font-bold text-sm px-5 py-2.5 self-start sm:self-auto shadow-xs cursor-pointer">
+            <span>+ Share something</span>
+          </button>
+        </div>
+
+        <!-- 2-Column Layout (Left: Feed, Right: Sidebar) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- LEFT COLUMN: LIVE COMMUNITY FEED -->
+          <div class="lg:col-span-8 space-y-6">
+            
+            <!-- Open Table Live Beacon Card -->
+            <article class="bg-honey border border-[#F2C14E] rounded-[28px] p-6 sm:p-7 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-5 card-lift relative overflow-hidden" style="background: radial-gradient(circle at 90% 15%, rgba(255, 255, 255, 0.4), transparent 60%), #f7ce68;">
+              <div class="flex items-start sm:items-center gap-4 relative z-10">
+                <div class="relative shrink-0">
+                  <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&h=120&q=80" alt="Priya Sharma" class="w-14 h-14 rounded-full object-cover ring-2 ring-espresso/20 shadow-xs">
+                  <span class="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-[#7BD389] ring-2 ring-honey animate-pulse" title="Hosting right now"></span>
+                </div>
+                <div>
+                  <div class="inline-flex items-center gap-2 mb-1">
+                    <span class="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-espresso text-milk">
+                      🟢 LIVE BEACON
+                    </span>
+                    <span class="text-xs font-bold text-espresso/80">Till 5:00 PM</span>
+                  </div>
+                  <h3 class="font-display font-extrabold text-base sm:text-lg text-espresso leading-snug">
+                    Open Table with Priya Sharma at the Big Oak Table
+                  </h3>
+                  <p class="text-xs sm:text-sm text-espresso/85 font-medium mt-0.5">
+                    Topic: “Early-stage B2B distribution & angel cheques” · <strong>3 of 6 chairs open</strong>
+                  </p>
+                </div>
+              </div>
+              <button type="button" onclick="openTableModal('Priya Sharma', 'till 5:00 PM', 'Early-stage B2B distribution', '3 of 6 chairs open')" class="btn-pill bg-espresso hover:bg-rust text-milk font-bold text-xs sm:text-sm px-6 py-3 shadow-md shrink-0 self-start sm:self-auto cursor-pointer relative z-10 hover:scale-105 transition-all">
+                <span>Pull Up a Chair →</span>
+              </button>
+            </article>
+
+            <!-- New Conversation Composer Trigger Card -->
+            <div class="bg-paper border border-border-warm rounded-[24px] p-4 sm:p-5 shadow-xs flex items-center gap-3.5 cursor-pointer card-lift" onclick="openNewPostModal()">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&h=80&q=80" alt="Your avatar" class="w-10 h-10 rounded-full object-cover ring-1 ring-border-warm shrink-0">
+              <div class="flex-1 px-4 py-2.5 rounded-full bg-cream border border-border-warm/70 text-xs sm:text-sm text-espresso/60 font-medium">
+                Share what you’re brewing, look for a collaborator, or invite someone for a filter coffee...
+              </div>
+              <button type="button" class="btn-pill bg-espresso text-milk text-xs font-bold px-4 py-2 shrink-0">
+                Post
+              </button>
+            </div>
+
+            <!-- Feed Post 1: Ananya Singh (with Authentic Book & Coffee Photo Attachment) -->
+            <article class="bg-paper border border-border-warm rounded-[28px] p-6 sm:p-7 shadow-xs card-lift">
+              <div class="flex items-center justify-between gap-3 mb-3.5">
+                <div class="flex items-center gap-3.5">
+                  <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=120&h=120&q=80" alt="Ananya Singh" class="w-12 h-12 rounded-full object-cover ring-2 ring-border-warm shrink-0">
+                    <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#7BD389] ring-2 ring-paper"></span>
+                  </div>
+                  <div class="leading-tight">
+                    <div class="flex items-center gap-2">
+                      <h3 class="font-display font-extrabold text-base text-espresso">Ananya Singh</h3>
+                      <span class="text-[11px] font-bold text-rust">· Pro</span>
+                    </div>
+                    <p class="text-xs text-espresso/65 font-medium mt-0.5">Writer & Creator · Sunday Morning Circle · 2h ago</p>
+                  </div>
+                </div>
+                <span class="text-[10px] font-extrabold tracking-wider uppercase px-3 py-1 rounded-full bg-[#FBE9B5] text-espresso border border-[#F2D58A]">
+                  Creators
+                </span>
+              </div>
+
+              <p class="text-sm sm:text-base text-espresso/90 font-medium leading-relaxed mb-4">
+                Looking for a writing buddy for Sunday mornings at the café. Coffee is on me if you bring an in-progress draft! Working on chapter 3 of my essay series today.
+              </p>
+
+              <!-- Photo Attachment -->
+              <div class="rounded-2xl overflow-hidden mb-4 border border-border-warm/80 max-h-[300px]">
+                <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&h=400&q=80" alt="Writing notebook, fountain pen and artisan cappuccino" class="w-full h-full object-cover">
+              </div>
+
+              <!-- Social Engagement Bar -->
+              <div class="flex items-center justify-between pt-3.5 border-t border-border-warm/70 text-xs sm:text-sm font-semibold text-espresso/70">
+                <div class="flex items-center gap-5 sm:gap-6">
+                  <button type="button" onclick="toggleLike(this)" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M12 21s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20Z"/></svg>
+                    <span class="like-count font-bold">24 likes</span>
+                  </button>
+                  <button type="button" onclick="openPostReplies('Ananya Singh', 'Looking for a writing buddy for Sunday mornings. Coffee is on me if you bring a draft.', '8 replies')" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+                    <span>8 replies</span>
+                  </button>
+                  <button type="button" onclick="sharePost('Ananya Singh writing buddy call')" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                    <span>Share</span>
+                  </button>
+                </div>
+                <button type="button" onclick="toggleBookmark(this)" class="hover:text-rust transition cursor-pointer" aria-label="Bookmark post">
+                  <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Feed Post 2: Kabir Khan (with Mobile Prototype Photo Attachment) -->
+            <article class="bg-paper border border-border-warm rounded-[28px] p-6 sm:p-7 shadow-xs card-lift">
+              <div class="flex items-center justify-between gap-3 mb-3.5">
+                <div class="flex items-center gap-3.5">
+                  <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&h=120&q=80" alt="Kabir Khan" class="w-12 h-12 rounded-full object-cover ring-2 ring-border-warm shrink-0">
+                    <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#7BD389] ring-2 ring-paper"></span>
+                  </div>
+                  <div class="leading-tight">
+                    <div class="flex items-center gap-2">
+                      <h3 class="font-display font-extrabold text-base text-espresso">Kabir Khan</h3>
+                      <span class="text-[11px] font-bold text-rust">· Host</span>
+                    </div>
+                    <p class="text-xs text-espresso/65 font-medium mt-0.5">Full-Stack Dev · Lucknow Tech Circle · 2h ago</p>
+                  </div>
+                </div>
+                <span class="text-[10px] font-extrabold tracking-wider uppercase px-3 py-1 rounded-full bg-[#FBE9B5] text-espresso border border-[#F2D58A]">
+                  Tech & Ops
+                </span>
+              </div>
+
+              <p class="text-sm sm:text-base text-espresso/90 font-medium leading-relaxed mb-4">
+                Shipping my first side project this month! A lightweight tool for freelance designers to track coffee shop invoices. Would love raw feedback from fellow builders at the Saturday catch-up!
+              </p>
+
+              <!-- Photo Attachment -->
+              <div class="rounded-2xl overflow-hidden mb-4 border border-border-warm/80 max-h-[300px]">
+                <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&h=400&q=80" alt="Mobile design interface on phone next to espresso cup" class="w-full h-full object-cover">
+              </div>
+
+              <!-- Social Engagement Bar -->
+              <div class="flex items-center justify-between pt-3.5 border-t border-border-warm/70 text-xs sm:text-sm font-semibold text-espresso/70">
+                <div class="flex items-center gap-5 sm:gap-6">
+                  <button type="button" onclick="toggleLike(this)" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M12 21s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20Z"/></svg>
+                    <span class="like-count font-bold">31 likes</span>
+                  </button>
+                  <button type="button" onclick="openPostReplies('Kabir Khan', 'Shipping my first side project this month. Would love feedback from designers at the next catch-up!', '15 replies')" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+                    <span>15 replies</span>
+                  </button>
+                  <button type="button" onclick="sharePost('Kabir Khan side project feedback')" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                    <span>Share</span>
+                  </button>
+                </div>
+                <button type="button" onclick="toggleBookmark(this)" class="hover:text-rust transition cursor-pointer" aria-label="Bookmark post">
+                  <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Feed Post 3: Rohan Verma (with Authentic Product Wireframes & Coffee Photo Attachment) -->
+            <article class="bg-paper border border-espresso/[0.08] rounded-[28px] p-6 sm:p-7 shadow-xs card-depth-subtle reveal-on-scroll">
+              <div class="flex items-center justify-between gap-3 mb-3.5">
+                <div class="flex items-center gap-3.5">
+                  <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Rohan Verma" class="w-12 h-12 rounded-full object-cover ring-2 ring-border-warm shrink-0">
+                    <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#7BD389] ring-2 ring-paper"></span>
+                  </div>
+                  <div class="leading-tight">
+                    <div class="flex items-center gap-2">
+                      <h3 class="font-display font-extrabold text-base text-espresso">Rohan Verma</h3>
+                      <span class="text-[11px] font-bold text-rust">· Product</span>
+                    </div>
+                    <p class="text-xs text-espresso/65 font-medium mt-0.5">Product Lead · Terrace Lounge · 4h ago</p>
+                  </div>
+                </div>
+                <span class="text-[10px] font-extrabold tracking-wider uppercase px-3 py-1 rounded-full bg-[#FBE9B5] text-espresso border border-[#F2D58A]">
+                  Product & UX
+                </span>
+              </div>
+
+              <p class="text-sm sm:text-base text-espresso/90 font-medium leading-relaxed mb-4">
+                Hosting a 45-min informal teardown of early-stage onboarding flows at Table 2 this Thursday. Bring your wireframes or your favorite onboarding friction examples! Filter coffee on me for the best teardown.
+              </p>
+
+              <!-- Photo Attachment -->
+              <div class="rounded-2xl overflow-hidden mb-4 border border-border-warm/80 max-h-[300px]">
+                <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=800&h=400&q=80" alt="UX Wireframes and sketches with coffee on wooden table" class="w-full h-full object-cover">
+              </div>
+
+              <!-- Social Engagement Bar -->
+              <div class="flex items-center justify-between pt-3.5 border-t border-border-warm/70 text-xs sm:text-sm font-semibold text-espresso/70">
+                <div class="flex items-center gap-5 sm:gap-6">
+                  <button type="button" onclick="toggleLike(this)" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M12 21s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20Z"/></svg>
+                    <span class="like-count font-bold">19 likes</span>
+                  </button>
+                  <button type="button" onclick="openPostReplies('Rohan Verma', 'Hosting a 45-min teardown of onboarding flows this Thursday at Table 2.', '11 replies')" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+                    <span>11 replies</span>
+                  </button>
+                  <button type="button" onclick="sharePost('Rohan Verma onboarding teardown')" class="flex items-center gap-2 hover:text-rust transition cursor-pointer">
+                    <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                    <span>Share</span>
+                  </button>
+                </div>
+                <button type="button" onclick="toggleBookmark(this)" class="hover:text-rust transition cursor-pointer" aria-label="Bookmark post">
+                  <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3Z"/></svg>
+                </button>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- RIGHT COLUMN: SIDEBAR WIDGETS -->
+          <div class="lg:col-span-4 space-y-6">
+            
+            <!-- WIDGET 1: COMING UP -->
+            <div class="bg-paper border border-espresso/[0.08] rounded-[28px] p-6 shadow-xs card-depth-subtle reveal-on-scroll">
+              <div class="flex items-center justify-between mb-5">
+                <h3 class="font-display text-lg font-extrabold text-espresso">Coming up this week</h3>
+                <a href="./index.html#events" class="text-rust font-bold text-xs hover:underline">See all →</a>
+              </div>
+
+              <div class="space-y-4">
+                <!-- Event 1 -->
+                <div class="flex items-center justify-between gap-3 group cursor-pointer p-2 rounded-xl hover:bg-sand/30 transition" onclick="showEventInfo('Founders & Filter Coffee', 'Oct 31 · 10:30 AM', '26 going')">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 rounded-xl bg-paper border border-border-warm px-2 py-1.5 text-center shrink-0 shadow-2xs leading-none">
+                      <span class="text-[9px] font-extrabold text-rust block uppercase tracking-wider">OCT</span>
+                      <span class="font-display font-extrabold text-lg text-espresso block pt-0.5">31</span>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm text-espresso group-hover:text-rust transition-colors leading-snug">Founders & Filter Coffee</h4>
+                      <p class="text-xs text-espresso/60 mt-0.5 font-medium">10:30 AM · 4 spots left</p>
+                    </div>
+                  </div>
+                  <span class="text-xs font-bold text-rust">RSVP</span>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="flex items-center justify-between gap-3 group cursor-pointer p-2 rounded-xl hover:bg-sand/30 transition" onclick="showEventInfo('Build in Public Workshop', 'Nov 04 · 6:00 PM', '32 going')">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 rounded-xl bg-paper border border-border-warm px-2 py-1.5 text-center shrink-0 shadow-2xs leading-none">
+                      <span class="text-[9px] font-extrabold text-rust block uppercase tracking-wider">NOV</span>
+                      <span class="font-display font-extrabold text-lg text-espresso block pt-0.5">04</span>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm text-espresso group-hover:text-rust transition-colors leading-snug">Build in Public Workshop</h4>
+                      <p class="text-xs text-espresso/60 mt-0.5 font-medium">6:00 PM · 32 attending</p>
+                    </div>
+                  </div>
+                  <span class="text-xs font-bold text-rust">RSVP</span>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="flex items-center justify-between gap-3 group cursor-pointer p-2 rounded-xl hover:bg-sand/30 transition" onclick="showEventInfo('Creators’ Catch-up', 'Nov 07 · 4:00 PM', '21 going')">
+                  <div class="flex items-center gap-3">
+                    <div class="w-11 rounded-xl bg-paper border border-border-warm px-2 py-1.5 text-center shrink-0 shadow-2xs leading-none">
+                      <span class="text-[9px] font-extrabold text-rust block uppercase tracking-wider">NOV</span>
+                      <span class="font-display font-extrabold text-lg text-espresso block pt-0.5">07</span>
+                    </div>
+                    <div>
+                      <h4 class="font-bold text-sm text-espresso group-hover:text-rust transition-colors leading-snug">Creators’ Catch-up</h4>
+                      <p class="text-xs text-espresso/60 mt-0.5 font-medium">4:00 PM · Open table</p>
+                    </div>
+                  </div>
+                  <span class="text-xs font-bold text-rust">RSVP</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- WIDGET 2: PEOPLE TO MEET (AT THE CAFÉ) -->
+            <div class="bg-paper border border-espresso/[0.08] rounded-[28px] p-6 shadow-xs card-depth-subtle reveal-on-scroll">
+              <div class="flex items-center justify-between mb-5">
+                <h3 class="font-display text-lg font-extrabold text-espresso">People to meet</h3>
+                <span class="text-[11px] font-bold text-[#2D663B] bg-[#E5F3E7] px-2 py-0.5 rounded-full">3 active now</span>
+              </div>
+
+              <div class="space-y-4">
+                <!-- Person 1: Rohan Verma -->
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div class="relative">
+                      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Rohan Verma" class="w-10 h-10 rounded-full object-cover ring-1 ring-border-warm shrink-0">
+                      <span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-[#7BD389] ring-1 ring-paper"></span>
+                    </div>
+                    <div class="leading-tight">
+                      <h4 class="font-bold text-sm text-espresso">Rohan Verma</h4>
+                      <p class="text-xs text-espresso/60 mt-0.5">Terrace Lounge · Product</p>
+                    </div>
+                  </div>
+                  <button type="button" onclick="openSayHiModal('Rohan Verma', 'Product manager', 'Product & UX', '💡 Hey Rohan! I\'d love to get your thoughts on a new product roadmap over coffee.', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80')" class="btn-pill bg-cream hover:bg-espresso text-espresso hover:text-milk border border-border-warm font-bold text-xs px-3.5 py-1.5 cursor-pointer transition">
+                    Invite ☕
+                  </button>
+                </div>
+
+                <!-- Person 2: Ishita Rao -->
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div class="relative">
+                      <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&h=120&q=80" alt="Ishita Rao" class="w-10 h-10 rounded-full object-cover ring-1 ring-border-warm shrink-0">
+                      <span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-[#7BD389] ring-1 ring-paper"></span>
+                    </div>
+                    <div class="leading-tight">
+                      <h4 class="font-bold text-sm text-espresso">Ishita Rao</h4>
+                      <p class="text-xs text-espresso/60 mt-0.5">Central Lounge · Photo</p>
+                    </div>
+                  </div>
+                  <button type="button" onclick="openSayHiModal('Ishita Rao', 'Photographer', 'Photography & Film', '📸 Hi Ishita, loved your photography portfolio. Up for a creative brainstorm at CoffeeConnects?', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&h=120&q=80')" class="btn-pill bg-cream hover:bg-espresso text-espresso hover:text-milk border border-border-warm font-bold text-xs px-3.5 py-1.5 cursor-pointer transition">
+                    Invite ☕
+                  </button>
+                </div>
+
+                <!-- Person 3: Sana Iqbal -->
+                <div class="flex items-center justify-between gap-3">
+                  <div class="flex items-center gap-3">
+                    <div class="relative">
+                      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80" alt="Sana Iqbal" class="w-10 h-10 rounded-full object-cover ring-1 ring-border-warm shrink-0">
+                      <span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-[#7BD389] ring-1 ring-paper"></span>
+                    </div>
+                    <div class="leading-tight">
+                      <h4 class="font-bold text-sm text-espresso">Sana Iqbal</h4>
+                      <p class="text-xs text-espresso/60 mt-0.5">Oak Table · Growth</p>
+                    </div>
+                  </div>
+                  <button type="button" onclick="openSayHiModal('Sana Iqbal', 'Marketing lead', 'Brand & Growth', '🚀 Hey Sana! Fellow marketer here, let\'s catch up over filter coffee.', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&h=120&q=80')" class="btn-pill bg-cream hover:bg-espresso text-espresso hover:text-milk border border-border-warm font-bold text-xs px-3.5 py-1.5 cursor-pointer transition">
+                    Invite ☕
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- WIDGET 3: CAFÉ AMBIENT BOARD (REAL PRODUCT PERSONALITY) -->
+            <div class="bg-espresso text-milk rounded-[28px] p-6 shadow-md border border-honey/20 card-depth-subtle reveal-on-scroll">
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-extrabold tracking-[0.14em] text-honey uppercase">Café Hearth Board</span>
+                <span class="w-2 h-2 rounded-full bg-[#7BD389] animate-pulse"></span>
+              </div>
+
+              <div class="space-y-3 text-xs font-semibold">
+                <div class="flex items-start gap-2.5 pb-2.5 border-b border-white/10">
+                  <span class="text-honey text-sm">☕</span>
+                  <div>
+                    <span class="text-honey font-bold block">On Bar Today</span>
+                    <span class="text-milk/75">Coorg Estate Arabica Pour-Over & Traditional Filter Kaapi</span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-2.5 pb-2.5 border-b border-white/10">
+                  <span class="text-honey text-sm">🎶</span>
+                  <div>
+                    <span class="text-honey font-bold block">Current Sound</span>
+                    <span class="text-milk/75">Warm Acoustic & Lo-Fi Vinyl Session</span>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-2.5">
+                  <span class="text-honey text-sm">📶</span>
+                  <div>
+                    <span class="text-honey font-bold block">Space Wi-Fi</span>
+                    <span class="text-milk/75">350 Mbps · Password: <code class="text-honey font-mono text-[11px] bg-black/40 px-1.5 py-0.5 rounded">goodcoffee</code></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CTA BANNER (PREMIUM AMBIENT NOTICEBOARD) -->
+    <section aria-labelledby="cta-title" class="py-14 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <div class="relative overflow-hidden rounded-[36px] p-8 sm:p-12 lg:p-16 shadow-xl border border-white/60 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 reveal-on-scroll card-depth-subtle" style="background: radial-gradient(circle at 85% 20%, rgba(255, 255, 255, 0.45), transparent 60%), linear-gradient(135deg, #f9d885 0%, #f7ce68 50%, #ecc156 100%);">
+          
+          <div class="absolute -right-20 -top-28 w-96 h-96 rounded-full bg-white/20 blur-2xl pointer-events-none" aria-hidden="true"></div>
+          
+          <div class="relative z-10 max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-espresso/10 text-espresso text-xs font-extrabold uppercase tracking-wider mb-3 backdrop-blur-xs">
+              <span>Your seat at the table is waiting</span>
+            </div>
+            <h2 id="cta-title" class="font-display text-3xl sm:text-4xl lg:text-[44px] leading-[1.08] font-extrabold text-espresso tracking-tight">
+              Got something to share?<br>
+              Start the conversation.
+            </h2>
+            <p class="text-espresso/85 font-medium text-base sm:text-lg mt-3 leading-relaxed max-w-xl">
+              Post an idea, find an accountability partner for your next project, or let the community know when you're arriving at the café.
+            </p>
+
+            <div class="flex items-center gap-3 mt-6">
+              <div class="flex -space-x-2 overflow-hidden" aria-hidden="true">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&h=80&q=80" alt="Member" class="w-8 h-8 rounded-full ring-2 ring-honey object-cover">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&h=80&q=80" alt="Member" class="w-8 h-8 rounded-full ring-2 ring-honey object-cover">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=80&h=80&q=80" alt="Member" class="w-8 h-8 rounded-full ring-2 ring-honey object-cover">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&h=80&q=80" alt="Member" class="w-8 h-8 rounded-full ring-2 ring-honey object-cover">
+              </div>
+              <span class="text-xs font-bold text-espresso">340+ members conversing regularly</span>
+            </div>
+          </div>
+
+          <div class="relative z-10 flex flex-wrap items-center gap-3.5 shrink-0">
+            <button type="button" onclick="openNewPostModal()" class="btn-pill bg-espresso hover:bg-rust text-milk font-bold px-8 py-4 text-base shadow-xl cursor-pointer hover:scale-105 transition-all">
+              <span>Start a conversation</span>
+              <svg class="w-4 h-4 stroke-current stroke-2 fill-none" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <a href="./index.html#events" class="btn-pill bg-paper/90 hover:bg-paper text-espresso border border-espresso/20 font-bold px-6 py-4 text-sm shadow-sm hover:scale-105 transition-all">
+              <span>View this week’s tables</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="border-t border-border-warm pt-8 pb-10 bg-cream">
+    <div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 text-sm text-espresso/70 font-semibold text-center lg:text-left">
+        
+        <!-- Left: Brand Logo + Slogan -->
+        <div class="flex flex-col sm:flex-row items-center gap-3 sm:gap-4">
+          <a href="./index.html" class="inline-flex items-center gap-2.5 text-espresso" aria-label="CoffeeConnects home">
+            <svg class="w-7 h-7 text-espresso stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 10h12v4a6 6 0 0 1-12 0v-4Z"/>
+              <path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/>
+              <path d="M4 21h14"/>
+              <path d="M8 3v3M12 2v4"/>
+            </svg>
+            <span class="text-xl font-extrabold tracking-[-0.04em] text-espresso">coffeeconnects<span class="text-rust">.</span></span>
+          </a>
+          <span class="hidden sm:inline text-border-warm" aria-hidden="true">·</span>
+          <span>Coffee + Conversations + Community.</span>
+        </div>
+
+        <!-- Center: Navigation Links -->
+        <nav class="flex flex-wrap justify-center items-center gap-6" aria-label="Footer navigation">
+          <a href="./index.html" class="hover:text-rust transition-colors">Home</a>
+          <a href="./about.html" class="hover:text-rust transition-colors">About</a>
+          <a href="./community.html" class="text-espresso font-bold hover:text-rust transition-colors" aria-current="page">Community</a>
+          <a href="./events.html" class="hover:text-rust transition-colors">Events</a>
+          <a href="./membership.html" class="hover:text-rust transition-colors">Membership</a>
+          <a href="./contact.html" class="hover:text-rust transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right: Location / Say Hello -->
+        <div class="text-center lg:text-right">
+          <a href="mailto:connect@vasu-kut.com?subject=Hello%20CoffeeConnects" class="hover:text-rust transition-colors">
+            Say Hello · IIM Lucknow Incubation Centre, Lucknow
+          </a>
+        </div>
+
+      </div>
+
+      <p class="text-center text-xs text-[#A39689] pt-8">
+        Concept preview · names, numbers and events are illustrative
+      </p>
+    </div>
+  </footer>
+
+  <!-- MODAL: SAY HI / COFFEE INVITE -->
+  <div id="say-hi-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-espresso/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-member-name">
+    <div class="bg-paper border border-border-warm rounded-[28px] max-w-lg w-full p-6 sm:p-8 shadow-2xl modal-animate relative">
+      <button type="button" onclick="closeSayHiModal()" class="absolute right-5 top-5 text-espresso/60 hover:text-espresso w-8 h-8 rounded-full bg-sand/40 flex items-center justify-center font-bold text-lg cursor-pointer" aria-label="Close modal">✕</button>
+      
+      <div class="flex items-center gap-4 border-b border-border-warm pb-4 mb-5">
+        <img id="modal-member-img" src="" alt="Member" class="w-14 h-14 rounded-full object-cover shrink-0 ring-2 ring-border-warm">
+        <div>
+          <span class="text-xs font-extrabold text-rust uppercase tracking-wider">Break the ice</span>
+          <h3 id="modal-member-name" class="font-display text-xl font-bold text-espresso">Send a Coffee Invite</h3>
+          <p id="modal-member-role" class="text-xs text-espresso/70"></p>
+        </div>
+      </div>
+
+      <p class="text-sm text-espresso/80 font-medium mb-3">Choose a conversation starter or write your own:</p>
+      
+      <div class="space-y-2 mb-4">
+        <button type="button" class="icebreaker-chip w-full text-left text-xs p-3 rounded-xl border border-border-warm bg-cream hover:bg-sand/40 text-espresso font-medium transition cursor-pointer" onclick="selectIcebreaker(this)">
+          ☕ "Hey! Would love to grab a 15-min coffee at CoffeeConnects and chat."
+        </button>
+        <button type="button" class="icebreaker-chip w-full text-left text-xs p-3 rounded-xl border border-border-warm bg-cream hover:bg-sand/40 text-espresso font-medium transition cursor-pointer" onclick="selectIcebreaker(this)">
+          💡 "I saw your profile on the community board and would love to connect over coffee."
+        </button>
+      </div>
+
+      <div class="mb-5">
+        <label for="invite-message" class="block text-xs font-bold text-espresso mb-1">Your Note:</label>
+        <textarea id="invite-message" rows="3" class="w-full text-sm p-3 rounded-xl border border-border-warm bg-cream focus:outline-rust text-espresso" placeholder="Write a short, friendly message..."></textarea>
+      </div>
+
+      <div class="flex items-center justify-end gap-3">
+        <button type="button" onclick="closeSayHiModal()" class="btn-pill px-5 py-2 text-xs font-bold text-espresso/70 hover:text-espresso cursor-pointer">Cancel</button>
+        <button type="button" onclick="sendCoffeeInvite()" class="btn-pill bg-honey hover:bg-[#ecc259] text-espresso font-bold text-sm px-6 py-2.5 shadow-sm cursor-pointer">
+          <span>Send Coffee Invite</span> ☕
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: OPEN TABLE JOIN -->
+  <div id="open-table-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-espresso/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="open-table-title">
+    <div class="bg-paper border border-border-warm rounded-[28px] max-w-md w-full p-6 sm:p-8 shadow-2xl modal-animate relative">
+      <button type="button" onclick="closeTableModal()" class="absolute right-5 top-5 text-espresso/60 hover:text-espresso w-8 h-8 rounded-full bg-sand/40 flex items-center justify-center font-bold text-lg cursor-pointer" aria-label="Close modal">✕</button>
+      
+      <div class="mb-4">
+        <span class="text-xs font-extrabold text-rust uppercase tracking-wider">Join Open Table</span>
+        <h3 id="open-table-title" class="font-display text-2xl font-bold text-espresso mt-1">Priya’s Open Table</h3>
+        <p class="text-xs font-semibold text-espresso/70 mt-1">Today at IIM Lucknow Incubation Centre · Free Entry</p>
+      </div>
+
+      <div class="p-3.5 rounded-xl bg-honey/40 border border-[#F2C14E] mb-5">
+        <p class="text-xs text-espresso font-semibold">📍 Table 4 · 3 seats available right now. Just show up or save your spot!</p>
+      </div>
+
+      <form onsubmit="confirmTableSpot(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-espresso mb-1">Your Name:</label>
+          <input type="text" required id="table-user-name" placeholder="e.g. Alex Morgan" class="w-full text-sm p-3 rounded-xl border border-border-warm bg-cream focus:outline-rust text-espresso font-medium">
+        </div>
+        <button type="submit" class="btn-pill bg-espresso hover:bg-rust text-milk font-bold text-sm w-full py-3.5 mt-2 shadow-md cursor-pointer justify-center">
+          <span>Confirm Table Seat</span> ☕
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: REPLIES / THREAD -->
+  <div id="thread-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 bg-espresso/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="thread-author">
+    <div class="bg-paper border border-border-warm rounded-[28px] max-w-lg w-full p-6 sm:p-8 shadow-2xl modal-animate relative max-h-[85vh] flex flex-col">
+      <button type="button" onclick="closeThreadModal()" class="absolute right-5 top-5 text-espresso/60 hover:text-espresso w-8 h-8 rounded-full bg-sand/40 flex items-center justify-center font-bold text-lg cursor-pointer" aria-label="Close modal">✕</button>
+      
+      <div class="border-b border-border-warm pb-3 mb-4 shrink-0">
+        <span class="text-xs font-extrabold text-rust uppercase tracking-wider">Community Conversation</span>
+        <h3 id="thread-author" class="font-display text-lg font-bold text-espresso mt-0.5">Post Replies</h3>
+      </div>
+
+      <div class="bg-sand/30 p-4 rounded-xl border border-border-warm/70 mb-4 shrink-0">
+        <p id="thread-post-text" class="text-sm font-semibold text-espresso"></p>
+      </div>
+
+      <div id="replies-list" class="space-y-3 overflow-y-auto flex-1 pr-1 mb-4 no-scrollbar">
+        <div class="p-3 bg-cream rounded-xl border border-border-warm/60">
+          <div class="flex items-center justify-between text-xs font-bold text-espresso mb-1">
+            <span>Rohan Verma</span>
+            <span class="text-espresso/50 font-normal">1h ago</span>
+          </div>
+          <p class="text-xs text-espresso/80">I’d love to join! Bringing my notebook this Sunday.</p>
+        </div>
+        <div class="p-3 bg-cream rounded-xl border border-border-warm/60">
+          <div class="flex items-center justify-between text-xs font-bold text-espresso mb-1">
+            <span>Sana Iqbal</span>
+            <span class="text-espresso/50 font-normal">30m ago</span>
+          </div>
+          <p class="text-xs text-espresso/80">See you at 10 AM at the café!</p>
+        </div>
+      </div>
+
+      <div class="pt-2 border-t border-border-warm flex gap-2 shrink-0">
+        <input type="text" id="thread-reply-input" placeholder="Write a reply..." class="flex-1 text-xs p-2.5 rounded-full border border-border-warm bg-cream focus:outline-rust text-espresso">
+        <button type="button" onclick="submitThreadReply()" class="btn-pill bg-honey text-espresso px-4 py-2 text-xs font-bold shadow-xs cursor-pointer">Reply</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-notification" class="fixed bottom-6 right-6 z-50 hidden max-w-sm p-4 bg-espresso text-milk rounded-2xl shadow-2xl border border-honey/30 toast-animate flex items-center gap-3">
+    <span id="toast-icon" class="text-2xl">🎉</span>
+    <div>
+      <h4 id="toast-title" class="font-bold text-xs text-honey">Success</h4>
+      <p id="toast-message" class="text-xs text-milk/90 mt-0.5 font-medium"></p>
+    </div>
+  </div>
+
+  <!-- CLIENT INTERACTIONS JAVASCRIPT -->
+  <script>
+    // Gathering category filter tabs
+    document.querySelectorAll('.gathering-filter-tab').forEach(function(tab) {
+      tab.addEventListener('click', function() {
+        var category = this.getAttribute('data-category');
+        
+        document.querySelectorAll('.gathering-filter-tab').forEach(function(t) {
+          t.classList.remove('bg-espresso', 'text-milk', 'shadow-xs');
+          t.classList.add('bg-paper', 'text-espresso/70', 'border', 'border-border-warm');
+          t.setAttribute('aria-selected', 'false');
+        });
+        
+        this.classList.remove('bg-paper', 'text-espresso/70', 'border', 'border-border-warm');
+        this.classList.add('bg-espresso', 'text-milk', 'shadow-xs');
+        this.setAttribute('aria-selected', 'true');
+
+        document.querySelectorAll('.gathering-card-item').forEach(function(card) {
+          var cardCategory = card.getAttribute('data-category');
+          if (category === 'all' || cardCategory === category) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Like toggle
+    function toggleLike(btn) {
+      var countEl = btn.querySelector('.like-count');
+      var svg = btn.querySelector('svg');
+      var count = parseInt(countEl.textContent, 10);
+      var isLiked = btn.getAttribute('data-liked') === 'true';
+
+      if (isLiked) {
+        btn.setAttribute('data-liked', 'false');
+        countEl.textContent = count - 1;
+        svg.style.fill = 'none';
+        btn.classList.remove('text-rust');
+      } else {
+        btn.setAttribute('data-liked', 'true');
+        countEl.textContent = count + 1;
+        svg.style.fill = '#9A381E';
+        btn.classList.add('text-rust');
+        showToast('Liked!', 'You liked this conversation.', '❤️');
+      }
+    }
+
+    // Bookmark toggle
+    function toggleBookmark(btn) {
+      var svg = btn.querySelector('svg');
+      var isSaved = btn.getAttribute('data-saved') === 'true';
+
+      if (isSaved) {
+        btn.setAttribute('data-saved', 'false');
+        svg.style.fill = 'none';
+        btn.classList.remove('text-rust');
+        showToast('Removed', 'Post removed from saved items.', '🔖');
+      } else {
+        btn.setAttribute('data-saved', 'true');
+        svg.style.fill = '#9A381E';
+        btn.classList.add('text-rust');
+        showToast('Saved', 'Post saved to your bookmarks!', '🔖');
+      }
+    }
+
+    // Share post
+    function sharePost(topic) {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(window.location.href);
+      }
+      showToast('Link Copied!', 'Conversation link copied to clipboard.', '🔗');
+    }
+
+    // Modal Handlers: Say Hi / Coffee Invite
+    function openSayHiModal(name, role, tags, prompt, photoUrl) {
+      document.getElementById('modal-member-name').textContent = 'Invite ' + name;
+      document.getElementById('modal-member-role').textContent = role + ' · ' + tags;
+      document.getElementById('invite-message').value = prompt || "Hey! Would love to grab a coffee at CoffeeConnects and chat.";
+      if (photoUrl) {
+        document.getElementById('modal-member-img').src = photoUrl;
+      }
+      document.getElementById('say-hi-modal').classList.remove('hidden');
+    }
+    function closeSayHiModal() {
+      document.getElementById('say-hi-modal').classList.add('hidden');
+    }
+    function selectIcebreaker(el) {
+      document.getElementById('invite-message').value = el.textContent.trim().replace(/^"/, '').replace(/"$/, '');
+    }
+    function sendCoffeeInvite() {
+      closeSayHiModal();
+      showToast('Invite Sent!', 'Your coffee invite was sent! You will be notified once accepted.', '☕');
+    }
+
+    // Modal Handlers: Open Table
+    function openTableModal(host, time, topic, seats) {
+      document.getElementById('open-table-title').textContent = host + '’s Open Table (' + time + ')';
+      document.getElementById('open-table-modal').classList.remove('hidden');
+    }
+    function closeTableModal() {
+      document.getElementById('open-table-modal').classList.add('hidden');
+    }
+    function confirmTableSpot(e) {
+      e.preventDefault();
+      var name = document.getElementById('table-user-name').value;
+      closeTableModal();
+      showToast('Spot Reserved!', 'Table seat confirmed for ' + name + '! See you at Table 4.', '☕');
+    }
+
+    // Modal Handlers: Thread / Replies
+    function openPostReplies(author, text, repliesText) {
+      document.getElementById('thread-author').textContent = 'Replies to ' + author;
+      document.getElementById('thread-post-text').textContent = text;
+      document.getElementById('thread-modal').classList.remove('hidden');
+    }
+    function closeThreadModal() {
+      document.getElementById('thread-modal').classList.add('hidden');
+    }
+    function submitThreadReply() {
+      var input = document.getElementById('thread-reply-input');
+      var val = input.value.trim();
+      if (!val) return;
+      var list = document.getElementById('replies-list');
+      var div = document.createElement('div');
+      div.className = 'p-3 bg-cream rounded-xl border border-border-warm/60';
+      div.innerHTML = '<div class="flex items-center justify-between text-xs font-bold text-espresso mb-1"><span>You</span><span class="text-espresso/50 font-normal">Just now</span></div><p class="text-xs text-espresso/80">' + val + '</p>';
+      list.appendChild(div);
+      input.value = '';
+      list.scrollTop = list.scrollHeight;
+      showToast('Reply Added', 'Your reply is now live on this conversation!', '💬');
+    }
+
+    function openNewPostModal() {
+      showToast('Noticeboard Active', 'You can reply to any active conversation or join open tables!', '💡');
+    }
+
+    function showEventInfo(title, meta, attendees) {
+      showToast(title, meta + ' · ' + attendees, '📅');
+    }
+
+    // Toast Utility
+    var toastTimer;
+    function showToast(title, message, icon) {
+      var toast = document.getElementById('toast-notification');
+      document.getElementById('toast-title').textContent = title;
+      document.getElementById('toast-message').textContent = message;
+      document.getElementById('toast-icon').textContent = icon || '🎉';
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() {
+        toast.classList.add('hidden');
+      }, 4000);
+    }
+
+    // Apple x Luma Smooth Scroll Reveal Observer
+    (function initScrollReveal() {
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('revealed');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        
+        document.querySelectorAll('.reveal-on-scroll').forEach(function(el) {
+          observer.observe(el);
+        });
+      } else {
+        document.querySelectorAll('.reveal-on-scroll').forEach(function(el) {
+          el.classList.add('revealed');
+        });
+      }
+    })();
+  </script>
+
+  <!-- FLOATING COLORFUL "SAY HELLO" QUICK CONTACT (Vibrant Ellipse) -->
+  <aside aria-label="Quick contact" class="fixed bottom-6 right-6 z-40 hidden sm:block">
+    <a href="mailto:connect@vasu-kut.com?subject=Hello%20CoffeeConnects" aria-label="Say Hello to CoffeeConnects" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-full bg-gradient-to-r from-[#F7CE68] via-[#F39C42] to-[#9A381E] text-white font-black text-sm shadow-[0_12px_32px_-6px_rgba(154,56,30,0.45)] border-2 border-white/50 hover:scale-105 hover:shadow-2xl transition-all group backdrop-blur-xs">
+      <span class="w-7 h-7 rounded-full bg-white/25 flex items-center justify-center text-sm group-hover:rotate-12 transition-transform shadow-2xs">☕</span>
+      <span class="tracking-wide text-white drop-shadow-xs">Say Hello</span>
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-emerald-600/50 animate-pulse ml-0.5"></span>
+    </a>
+  </aside>
+</body>
+</html>
